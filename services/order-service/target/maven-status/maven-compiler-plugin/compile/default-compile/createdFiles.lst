@@ -1,0 +1,3 @@
+com\wyc\order\controller\OrderController.class
+com\wyc\order\OrderApplication.class
+com\wyc\order\feign\ProductFeignClient.class
